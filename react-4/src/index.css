@@ -1,0 +1,28 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --text: #17243b;
+  --muted: #5e6a80;
+  --accent: #0a7ea4;
+  --accent-dark: #075f7b;
+  --danger: #d64a4a;
+  --border: #d7deea;
+  --shadow: 0 14px 32px rgba(15, 40, 80, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, #ecf5ff, var(--bg));
+  color: var(--text);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

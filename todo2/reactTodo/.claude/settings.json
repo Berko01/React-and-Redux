@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(node_modules/.bin/vite build:*)",
+      "Bash(rm -rf /Users/beko/Desktop/react-projects/todo2/reactTodo/.git)",
+      "Bash(git -C /Users/beko/Desktop/react-projects/todo2/reactTodo init)",
+      "Bash(git -C /Users/beko/Desktop/react-projects/todo2/reactTodo branch -m main)"
+    ],
+    "additionalDirectories": [
+      "/Users/beko/Desktop/react-projects/todo2/reactTodo"
+    ]
+  }
+}

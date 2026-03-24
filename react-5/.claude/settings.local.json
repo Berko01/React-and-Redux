@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install classnames)",
+      "Bash(npm install tailwindcss @tailwindcss/vite --save-dev)",
+      "Bash(ls /Users/beko/Desktop/react-projects/react-5/src/*.css)"
+    ]
+  }
+}

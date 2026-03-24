@@ -1,0 +1,28 @@
+.form {
+  display: flex;
+  gap: 12px;
+}
+
+.inputContainer {
+  flex: 1;
+}
+
+.input {
+  height: 64px;
+  padding: 0 16px;
+  border: 2px solid #222;
+  font-size: 18px;
+  outline: none;
+  width: 100%;
+}
+
+.button {
+  height: 64px;
+  padding: 0 24px;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}

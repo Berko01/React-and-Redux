@@ -1,0 +1,65 @@
+.createBookWrapper {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.createBookWrapper h2 {
+  margin: 0 0 14px;
+}
+
+.createBookForm {
+  display: grid;
+  gap: 12px;
+}
+
+.formField {
+  display: grid;
+  gap: 6px;
+}
+
+.formField label {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.bookInput {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.bookInput:focus {
+  outline: 2px solid #8ecce0;
+  border-color: transparent;
+}
+
+.btnPrimary {
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  padding: 9px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btnPrimary:hover {
+  background: var(--accent-dark);
+}
+
+.btnSubmit {
+  width: fit-content;
+}
+
+@media (max-width: 560px) {
+  .btnSubmit {
+    width: 100%;
+  }
+}

@@ -1,0 +1,50 @@
+.bookCard {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.bookCardActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.bookCardSeparator {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 10px 0;
+  opacity: 0.5;
+}
+
+.iconBtn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #eaf0fa;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+}
+
+.iconBtnDelete {
+  color: var(--danger);
+}
+
+.bookCardImage {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+.bookTitle {
+  margin: 12px 0 2px;
+  font-size: 1rem;
+  line-height: 1.35;
+}

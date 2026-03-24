@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next:*)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(find /Users/beko/Desktop/react-projects/todo -not -path */node_modules/* -not -path */.next/* -not -path */.git/* -type f -o -type d)"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "1bcc",
+      "name": "aea",
+      "role": "daad",
+      "status": "adad"
+    },
+    {
+      "id": "d058",
+      "name": "beko",
+      "role": "tes",
+      "status": "active"
+    }
+  ],
+  "albums": [
+    {
+      "id": "a6ab",
+      "userId": "1bcc",
+      "title": "vererasda"
+    },
+    {
+      "id": "89b7",
+      "userId": null,
+      "title": "re"
+    },
+    {
+      "id": "bd28",
+      "userId": null,
+      "title": "be"
+    },
+    {
+      "id": "8100",
+      "userId": null,
+      "title": "ew"
+    },
+    {
+      "id": "5dd8",
+      "userId": null,
+      "title": "re"
+    },
+    {
+      "id": "22c0",
+      "userId": null,
+      "title": "re"
+    },
+    {
+      "id": "85f6",
+      "userId": null,
+      "title": "be"
+    },
+    {
+      "id": "38f1",
+      "userId": null,
+      "title": "re"
+    },
+    {
+      "id": "d8f2",
+      "userId": null,
+      "title": "er"
+    },
+    {
+      "id": "d707",
+      "userId": null,
+      "title": "rere"
+    },
+    {
+      "id": "bf6d",
+      "userId": null,
+      "title": "er"
+    }
+  ],
+  "photos": [
+    {
+      "id": "4985",
+      "albumId": null,
+      "title": "rere",
+      "url": "https://picsum.photos/seed/1/200"
+    },
+    {
+      "id": "bba9",
+      "albumId": "a6ab",
+      "title": "rear",
+      "url": "https://picsum.photos/seed/1/200"
+    },
+    {
+      "id": "81c0",
+      "albumId": "89b7",
+      "title": "re",
+      "url": "https://seethewild.org/wp-content/uploads/2025/02/great-plain-wolf-in-winter.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

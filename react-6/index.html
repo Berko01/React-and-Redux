@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>react-6</title>
+    <script>
+      (() => {
+        const storageKey = 'react-6-theme'
+        const root = document.documentElement
+        const storedTheme = localStorage.getItem(storageKey)
+        const theme =
+          storedTheme === 'light' || storedTheme === 'dark' || storedTheme === 'system'
+            ? storedTheme
+            : 'system'
+        const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        const resolvedTheme = theme === 'system' ? systemTheme : theme
+
+        root.classList.toggle('dark', resolvedTheme === 'dark')
+        root.style.colorScheme = resolvedTheme
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

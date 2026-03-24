@@ -1,0 +1,50 @@
+.todo-item {
+  min-height: 72px;
+  background: #000;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.todo-item-text {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.todo-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo-item-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+
+.todo-item-btn:hover {
+  opacity: 0.6;
+}
+
+.todo-edit-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #fff;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+  outline: none;
+  width: 100%;
+}

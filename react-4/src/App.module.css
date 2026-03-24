@@ -1,0 +1,11 @@
+.appContainer {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 36px 0 48px;
+}
+
+.appHeader h1 {
+  margin: 0 0 22px;
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  letter-spacing: 0.5px;
+}
